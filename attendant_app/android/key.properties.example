@@ -1,0 +1,8 @@
+# نسخ هذا الملف إلى key.properties وتعبئة القيم
+# لا ترفع key.properties إلى Git أبداً
+
+storePassword=كلمة_مرور_المفتاح
+keyPassword=كلمة_مرور_المفتاح
+keyAlias=petrotrack
+# المسار: upload-keystore.jks داخل attendant_app (../ من مجلد android)
+storeFile=../upload-keystore.jks
